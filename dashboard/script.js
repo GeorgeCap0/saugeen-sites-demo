@@ -123,7 +123,7 @@ if (activity) {
   if (published && published.savedAt) document.getElementById("last-updated").textContent = published.savedAt;
   const count = read("blank-demo-requests", 0);
   const left = document.getElementById("edits-left");
-  left.firstChild.textContent = String(Math.max(0, 2-count)) + " ";
+  left.firstChild.textContent = String(Math.max(0, 6-count)) + " ";
   if (draft && published && JSON.stringify(strip(draft)) !== JSON.stringify(strip(published))) {
     const note = document.createElement("span");
     note.className = "status";
@@ -184,13 +184,13 @@ if (document.getElementById("save-draft")) {
     if (!write("blank-demo-draft", next)) return;
     if (publish) {
       if (!write("blank-demo-published", next)) return;
-      addEvent("Website text published", "Updated self-serve text for " + (data.name || "Example Café") + ".");
+      addEvent("Website updates published", "Updated self-serve text or photo swaps for " + (data.name || "Example Café") + ".");
     } else {
-      addEvent("Draft saved", "Unpublished self-serve text edits for " + (data.name || "Example Café") + ".");
+      addEvent("Draft saved", "Unpublished self-serve text edits or photo swaps for " + (data.name || "Example Café") + ".");
     }
     dirty = false;
     state.textContent = publish ? "Published" : "Draft saved";
-    toast(publish ? "Demo text edits published to the sample website." : "Draft saved in this browser.");
+    toast(publish ? "Demo text edits and photo swaps published to the sample website." : "Draft saved in this browser.");
   }
   document.getElementById("save-draft").addEventListener("click", () => save(false));
   document.getElementById("publish").addEventListener("click", () => save(true));
