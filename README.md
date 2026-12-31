@@ -12,9 +12,9 @@ Unknown paths should return `404.html`. On Cloudflare Pages, a root `404.html` d
 Cloudflare Pages serves JavaScript and CSS with a long browser cache by default. After a change to any script or stylesheet:
 
 1. Increment the number in `ASSET_VERSION`.
-2. Update every `?v=` query on script and stylesheet tags in the HTML files to that same number (`brand.js`, `styles.css`, `scroll-landing.css`, `scroll-landing.js`, `dashboard/script.js`, `sample-client-site/styles.css`, and `sample-client-site/script.js`).
+2. Update every `?v=` query on script and stylesheet tags in the HTML files to that same number (`brand.js`, `styles.css`, `scroll-landing.css`, `scroll-landing.js`, `dashboard/script.js`, `dashboard/tour.js`, `sample-client-site/styles.css`, and `sample-client-site/script.js`).
 3. Keep `_headers` in the site root. It sets `Cache-Control: no-cache` on HTML, JS, and CSS so browsers revalidate those files. Fonts and images keep the default cache.
 
-The current asset version is `6`.
+The current asset version is `7`.
 
 Live demo: https://demo.georgecap.net

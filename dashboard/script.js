@@ -64,6 +64,7 @@ const signin = document.getElementById("signin-form");
 if (signin) {
   signin.addEventListener("submit", e => {
     e.preventDefault();
+    try { sessionStorage.setItem("blank-demo-tour-pending", "1"); } catch (_) {}
     location.href = "dashboard.html";
   });
   document.getElementById("forgot").addEventListener("click", () => {
