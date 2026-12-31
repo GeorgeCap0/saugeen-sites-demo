@@ -121,3 +121,7 @@ dialog{border:0;border-radius:15px;padding:25px;width:min(680px,92vw);max-height
 }
 
 .divider > span{white-space:nowrap}
+.plan-option small + small{margin-top:3px;color:#172033;font-weight:600}
+.plan-note{margin:14px 0 0;font-size:12px;line-height:1.55;color:#627086}
+.plan-note strong{color:#172033}
+.plan-card .plan-note{margin:0 0 12px}
