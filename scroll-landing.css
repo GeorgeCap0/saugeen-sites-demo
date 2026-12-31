@@ -489,8 +489,16 @@ button { font: inherit; cursor: pointer; }
 .monthly-item.hot { border-color: #9eb0ff; }
 .monthly-item strong { display: block; font-size: 13px; font-weight: 800; }
 .monthly-item small { display: block; font-size: 11px; color: var(--ink-muted); }
+.monthly-item small + small { margin-top: 2px; color: var(--ink); font-weight: 600; }
 .monthly-item b { font-size: 17px; font-weight: 900; letter-spacing: -0.03em; white-space: nowrap; }
 .monthly-item b span { font-size: 11px; font-weight: 500; color: var(--ink-muted); }
+.edit-note {
+  margin: -6px 0 18px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.edit-note strong { color: var(--ink); font-weight: 800; }
 
 /* Bottom CTA bar */
 .final-cta {

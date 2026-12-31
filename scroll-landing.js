@@ -1121,7 +1121,7 @@
       { num: '01', title: 'WE BUILD', desc: 'We design a real website preview for your business first.' },
       { num: '02', title: 'YOU REVIEW', desc: 'Tell us what to tweak. Nothing goes live until you love it.' },
       { num: '03', title: 'LAUNCH', desc: 'One-time fee. You own 100% of your HTML files forever.' },
-      { num: '04', title: 'HOST & EDIT', desc: 'Optional monthly care for hosting, SSL and quick edits.' }
+      { num: '04', title: 'HOST & EDIT', desc: 'Optional monthly care for hosting, SSL and change requests.' }
     ];
 
     const gridTop = isMobile ? topY + 24 + hSz * 2.35 : H * 0.52;
