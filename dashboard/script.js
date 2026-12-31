@@ -184,13 +184,13 @@ if (document.getElementById("save-draft")) {
     if (!write("blank-demo-draft", next)) return;
     if (publish) {
       if (!write("blank-demo-published", next)) return;
-      addEvent("Website changes published", "Updated content for " + (data.name || "Example Café") + ".");
+      addEvent("Website text published", "Updated self-serve text for " + (data.name || "Example Café") + ".");
     } else {
-      addEvent("Draft saved", "Unpublished changes to " + (data.name || "Example Café") + ".");
+      addEvent("Draft saved", "Unpublished self-serve text edits for " + (data.name || "Example Café") + ".");
     }
     dirty = false;
     state.textContent = publish ? "Published" : "Draft saved";
-    toast(publish ? "Demo changes published to the sample website." : "Draft saved in this browser.");
+    toast(publish ? "Demo text edits published to the sample website." : "Draft saved in this browser.");
   }
   document.getElementById("save-draft").addEventListener("click", () => save(false));
   document.getElementById("publish").addEventListener("click", () => save(true));
