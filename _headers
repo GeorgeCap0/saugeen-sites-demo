@@ -1,6 +1,7 @@
 # HTML, CSS, and JS revalidate on every load so a deploy is visible without a hard refresh.
 # Query strings (?v= from ASSET_VERSION) still bust any cache that ignores these headers.
 # Fonts and images keep Cloudflare Pages default caching.
+# Dashboard routes are listed without .html because Pages serves pretty URLs.
 
 /
   Cache-Control: no-cache
@@ -14,7 +15,16 @@
 /dashboard/
   Cache-Control: no-cache
 
-/dashboard/*.html
+/dashboard/editor
+  Cache-Control: no-cache
+
+/dashboard/dashboard
+  Cache-Control: no-cache
+
+/dashboard/billing
+  Cache-Control: no-cache
+
+/dashboard/signin
   Cache-Control: no-cache
 
 /sample-client-site
@@ -23,20 +33,8 @@
 /sample-client-site/
   Cache-Control: no-cache
 
-/sample-client-site/*.html
-  Cache-Control: no-cache
-
 /*.js
   Cache-Control: no-cache
 
 /*.css
-  Cache-Control: no-cache
-
-/dashboard/*.js
-  Cache-Control: no-cache
-
-/sample-client-site/*.js
-  Cache-Control: no-cache
-
-/sample-client-site/*.css
   Cache-Control: no-cache
