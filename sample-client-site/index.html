@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<script src="../brand.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Example Café | Lakeside Coffee &amp; Bakery</title>
+  <meta name="description" content="A sample website for Example Café, a fictional lakeside café in Ontario.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <div class="topbar">Sample website · Example Café is a fictional business. All content, prices and details are placeholders.</div>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="43" height="43"><span>Example Café<small>COFFEE · BAKERY · LAKESIDE</small></span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      <nav id="navlinks" aria-label="Main">
+        <a href="#about">Our story</a>
+        <a href="#menu">The menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit us</a>
+        <a class="btn small" href="#contact">Say hello <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="line"></span> A little café by Lake Huron</p>
+        <h1>Good coffee.<br>Slow mornings.<br><em>Stay awhile.</em></h1>
+        <p class="lead">Welcome to Example Café, a neighbourhood coffee shop and bakery. This is example text about freshly brewed coffee, warm pastries and the slower side of lakeside life.</p>
+        <div class="actions">
+          <a class="btn" href="#menu">Explore our menu <span>↓</span></a>
+          <a class="textlink" href="#visit">Find your way here <span>↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>Example hours</strong><span>Mon–Fri, 7 am – 4 pm</span></div>
+          <div><strong>Example location</strong><span>123 Example Street, Ontario</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-arch"><img src="assets/hero-lake.svg" alt="Illustrated placeholder of a sailboat on a lake at sunset"></div>
+        <div class="hero-inset"><img src="assets/coffee.svg" alt="Illustrated placeholder of a cup of coffee"></div>
+        <div class="stamp"><span>MADE BY THE LAKE</span><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34V15M20 25C8 25 7 14 8 12c10 0 12 7 12 13Zm0-9c-1-10 7-14 12-14 1 11-5 15-12 14Z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>POURED WITH CARE</span></div>
+        <span class="placeholder-tag">Placeholder illustration</span>
+      </div>
+    </section>
+
+    <div class="ribbon" aria-hidden="true"><span>Coffee</span><i>✳</i><span>Fresh bakes</span><i>✳</i><span>Light lunches</span><i>✳</i><span>Lakeside moments</span><i>✳</i><span>Good company</span></div>
+
+    <section class="about wrap section" id="about">
+      <div class="about-images">
+        <figure><img src="assets/storefront.svg" alt="Illustrated placeholder storefront of Example Café"><figcaption>Placeholder image</figcaption></figure>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">01 / Our story</p>
+        <h2>A familiar table.<br><em>An open door.</em></h2>
+        <p>Example Café started with a simple idea: make a welcoming place where neighbours and visitors can pause for a good cup of coffee. This paragraph is a placeholder for the business owner's story.</p>
+        <p>Here, you can tell customers who you are, how long you've been part of the community, and what makes your café special. Add the details that make people want to stop in.</p>
+        <div class="signature">The Example Café team</div>
+        <div class="values">
+          <div><h3>Local at heart</h3><p>Example detail about local ingredients and suppliers.</p></div>
+          <div><h3>Baked fresh</h3><p>Example detail about breads and pastries made each day.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">02 / From our kitchen</p><h2>Something for <em>every craving.</em></h2></div>
+          <p>An example menu with example prices in Canadian dollars. Replace these items with your own favourites.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Menu categories">
+          <button role="tab" id="tab-all" aria-selected="true" aria-controls="menu-grid" data-filter="all">Everything</button>
+          <button role="tab" id="tab-coffee" aria-selected="false" aria-controls="menu-grid" data-filter="coffee">Coffee &amp; tea</button>
+          <button role="tab" id="tab-bakery" aria-selected="false" aria-controls="menu-grid" data-filter="bakery">Bakery</button>
+          <button role="tab" id="tab-lunch" aria-selected="false" aria-controls="menu-grid" data-filter="lunch">Lunch &amp; catering</button>
+        </div>
+        <div class="menu-layout">
+          <figure class="menu-image"><img src="assets/bread-menu.svg" alt="Illustrated placeholder of bread and a croissant"><figcaption>Placeholder image</figcaption></figure>
+          <div class="menu-grid" id="menu-grid" role="tabpanel" aria-label="Menu items">
+            <article data-category="coffee"><span class="tag">Coffee &amp; tea</span><div class="item"><h3>Example Latte</h3><span>$4.50</span></div><p>A short description of this example drink, with your choice of milk.</p></article>
+            <article data-category="bakery"><span class="tag">Bakery</span><div class="item"><h3>Example Croissant</h3><span>$4.00</span></div><p>A short description of a buttery, freshly baked example pastry.</p></article>
+            <article data-category="coffee"><span class="tag">Coffee &amp; tea</span><div class="item"><h3>Example Drip Coffee</h3><span>$3.00</span></div><p>A short description of the day's featured example coffee.</p></article>
+            <article data-category="lunch"><span class="tag">Lunch</span><div class="item"><h3>Example Sandwich</h3><span>$12.00</span></div><p>A short description of an example lunch served with a side salad.</p></article>
+            <article data-category="bakery"><span class="tag">Bakery</span><div class="item"><h3>Example Sourdough</h3><span>$8.00</span></div><p>A short description of an example loaf, available to take home.</p></article>
+            <article data-category="lunch"><span class="tag">Catering</span><div class="item"><h3>Example Pastry Box</h3><span>From $30</span></div><p>An example catering option for meetings, parties and special days.</p></article>
+            <article data-category="coffee"><span class="tag">Coffee &amp; tea</span><div class="item"><h3>Example Herbal Tea</h3><span>$3.50</span></div><p>A short description of an example selection of loose-leaf teas.</p></article>
+            <article data-category="bakery"><span class="tag">Bakery</span><div class="item"><h3>Example Seasonal Cake</h3><span>$5.50</span></div><p>A short description of an example slice that changes with the season.</p></article>
+          </div>
+        </div>
+        <p class="menu-note">Example prices before tax. Add your allergy and dietary information here.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section wrap section" id="gallery">
+      <div class="section-head">
+        <div><p class="eyebrow">03 / A look inside</p><h2>Little moments, <em>by the water.</em></h2></div>
+        <p>These illustrated placeholders show where your own photos of the café, food and town would go.</p>
+      </div>
+      <div class="gallery">
+        <button class="g1" data-caption="Example coffee"><img src="assets/coffee.svg" alt="Placeholder illustration: coffee"><span>Example coffee</span></button>
+        <button class="g2" data-caption="Example pastries"><img src="assets/croissant.svg" alt="Placeholder illustration: croissant"><span>Example pastries</span></button>
+        <button class="g3" data-caption="Example lake view"><img src="assets/lake-sunset.svg" alt="Placeholder illustration: lake at sunset"><span>Example lake view</span></button>
+        <button class="g4" data-caption="Example bakery"><img src="assets/bread-light.svg" alt="Placeholder illustration: bread"><span>Example bakery</span></button>
+        <button class="g5" data-caption="Example lakeside morning"><img src="assets/lake-blue.svg" alt="Placeholder illustration: lake in the morning"><span>Example lakeside morning</span></button>
+        <button class="g6" data-caption="Example afternoon coffee"><img src="assets/coffee-green.svg" alt="Placeholder illustration: coffee on a green table"><span>Example afternoon coffee</span></button>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">04 / Come on by</p><h2>We'll save you <em>a seat.</em></h2></div>
+          <p>Example hours and location for our fictional town on the shores of Lake Huron.</p>
+        </div>
+        <div class="visit-grid">
+          <div class="visit-info">
+            <h3>Opening hours</h3>
+            <table><tbody>
+              <tr data-days="1,2,3,4,5"><th scope="row">Monday – Friday</th><td>7:00 am – 4:00 pm</td></tr>
+              <tr data-days="6"><th scope="row">Saturday</th><td>8:00 am – 4:00 pm</td></tr>
+              <tr data-days="0"><th scope="row">Sunday</th><td>9:00 am – 2:00 pm</td></tr>
+            </tbody></table>
+            <p class="small-note">Example holiday hours go here.</p>
+            <h3 class="location-title">Find us</h3>
+            <address>123 Example Street<br>Example Town (a placeholder near Port Elgin)<br>Ontario, Canada</address>
+          </div>
+          <figure class="map"><img src="assets/map.svg" alt="Illustrated placeholder map showing Example Café near Lake Huron"><figcaption>Map placeholder · Replace with an interactive map</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact wrap section" id="contact">
+      <div>
+        <p class="eyebrow">05 / Get in touch</p>
+        <h2>Say <em>hello.</em></h2>
+        <p class="lead">Have a question about catering, special orders or anything else? Use this example contact section to reach the café.</p>
+        <dl class="contact-list">
+          <div><dt>Email</dt><dd>hello@example.com</dd></div>
+          <div><dt>Phone</dt><dd>(555) 010-0123 <small>example number</small></dd></div>
+        </dl>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <div class="two">
+          <label>Your name<input name="name" autocomplete="name" placeholder="Example name" required></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        </div>
+        <label>Message<textarea name="message" rows="4" placeholder="Write an example message…" required></textarea></label>
+        <button class="btn" type="submit">Send message <span>↗</span></button>
+        <p class="form-status" id="contact-status" role="status">Demo form only. No messages are sent.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <a class="brand" href="#top"><img src="assets/icon.svg" alt="" width="43" height="43"><span>Example Café<small>COFFEE · BAKERY · LAKESIDE</small></span></a>
+        <nav aria-label="Footer"><a href="#about">Our story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><a href="#contact">Contact</a></nav>
+        <a href="#top">Back to top ↑</a>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Example Café. Fictional sample business.</span><span>Sample website by [[brand]] · [[domain]]</span></div>
+    </div>
+  </footer>
+  <dialog id="lightbox"><button class="close" aria-label="Close image">×</button><img src="assets/coffee.svg" alt=""><p></p></dialog>
+</body>
+</html>

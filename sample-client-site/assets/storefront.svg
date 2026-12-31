@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="#dfc6a5"/>
+    <rect y="535" width="800" height="65" fill="#b6a184"/>
+    <rect x="105" y="55" width="590" height="485" fill="#f1e4c8"/>
+    <path d="M85 65 L400 0 L715 65 V100 H85Z" fill="#315b50"/>
+    <rect x="270" y="120" width="260" height="65" rx="4" fill="#315b50"/>
+    <text x="400" y="165" text-anchor="middle" font-family="Georgia,serif" font-size="36" fill="#f6ecd6">Example Café</text>
+    <rect x="150" y="205" width="500" height="30" fill="#a94f35"/>
+    <path d="M150.0 205 h62.5 v85 q-31.25 35 -62.5 0Z" fill="#a94f35"/><path d="M212.5 205 h62.5 v85 q-31.25 35 -62.5 0Z" fill="#315b50"/><path d="M275.0 205 h62.5 v85 q-31.25 35 -62.5 0Z" fill="#a94f35"/><path d="M337.5 205 h62.5 v85 q-31.25 35 -62.5 0Z" fill="#315b50"/><path d="M400.0 205 h62.5 v85 q-31.25 35 -62.5 0Z" fill="#a94f35"/><path d="M462.5 205 h62.5 v85 q-31.25 35 -62.5 0Z" fill="#315b50"/><path d="M525.0 205 h62.5 v85 q-31.25 35 -62.5 0Z" fill="#a94f35"/><path d="M587.5 205 h62.5 v85 q-31.25 35 -62.5 0Z" fill="#315b50"/>
+    <rect x="150" y="320" width="295" height="198" fill="#315b50"/>
+    <rect x="165" y="334" width="265" height="170" fill="#dfb77f"/>
+    <path d="M297 334V504 M165 420H430" stroke="#315b50" stroke-width="10"/>
+    <path d="M180 400 L230 345 M195 410 L250 348 M315 490 L385 432" stroke="#f5e4bd" stroke-width="9" opacity=".6"/>
+    <rect x="480" y="320" width="150" height="220" fill="#315b50"/>
+    <path d="M498 440V370Q498 338 555 338Q612 338 612 370V440Z" fill="#d8ae77"/>
+    <circle cx="605" cy="465" r="6" fill="#f1d9a8"/>
+    <rect x="140" y="512" width="315" height="22" fill="#a94f35"/>
+    <ellipse cx="150" cy="505" rx="23" ry="15" fill="#4e795b"/><ellipse cx="175" cy="497" rx="23" ry="15" fill="#6d8c60"/><ellipse cx="200" cy="489" rx="23" ry="15" fill="#315b50"/><ellipse cx="225" cy="505" rx="23" ry="15" fill="#4e795b"/><ellipse cx="250" cy="497" rx="23" ry="15" fill="#6d8c60"/><ellipse cx="275" cy="489" rx="23" ry="15" fill="#315b50"/><ellipse cx="300" cy="505" rx="23" ry="15" fill="#4e795b"/><ellipse cx="325" cy="497" rx="23" ry="15" fill="#6d8c60"/><ellipse cx="350" cy="489" rx="23" ry="15" fill="#315b50"/><ellipse cx="375" cy="505" rx="23" ry="15" fill="#4e795b"/><ellipse cx="400" cy="497" rx="23" ry="15" fill="#6d8c60"/><ellipse cx="425" cy="489" rx="23" ry="15" fill="#315b50"/><ellipse cx="450" cy="505" rx="23" ry="15" fill="#4e795b"/>
+    <path d="M645 490H720L708 565H657Z" fill="#a94f35"/>
+    <g fill="#315b50"><path d="M680 495Q620 440 650 405Q690 435 680 495Z"/><path d="M680 495Q685 410 725 395Q745 450 680 495Z"/><path d="M680 495Q720 450 755 455Q735 495 680 495Z"/></g>
+    <path d="M48 475L65 400H115L130 575" fill="none"/><path d="M45 575L62 425H125L140 575" fill="#315b50" stroke="#8b6040" stroke-width="8"/><path d="M72 460H112 M70 485H115 M68 510H105" stroke="#f1e4c8" stroke-width="4" stroke-linecap="round"/>
+    </svg>

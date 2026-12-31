@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice"><rect width="800" height="600" fill="#e8e5d2"/>
+    <path d="M0 0H235Q205 100 250 190T220 350Q180 455 240 600H0Z" fill="#a9c5bb"/>
+    <path d="M0 0H220Q190 100 235 190T205 350Q165 455 225 600" fill="none" stroke="#c9dbce" stroke-width="8"/>
+    <path d="M480 0H720V170H480Z" fill="#cbd5b4" rx="20"/>
+    <rect x="300" y="395" width="170" height="135" rx="18" fill="#cbd5b4"/>
+    <path d="M280 -20L320 620 M480 -20L510 620 M700 -20L730 620 M200 115L820 80 M210 300L820 270 M220 555L820 520" stroke="#faf6e9" stroke-width="23"/>
+    <path d="M215 425L820 390 M380 0L410 620" stroke="#f5f0df" stroke-width="12"/>
+    <g fill="#ddd8c2">
+    <path d="M515 310l155-12 4 65-155 12Z M535 440l65-5 5 65-65 5Z M630 435l65-5 5 65-65 5Z"/>
+    <path d="M245 145l48-3 10 120-48 5Z M330 140h55l5 120-55 5Z"/>
+    </g>
+    <g fill="#9fb28b"><circle cx="540" cy="45" r="24"/><circle cx="610" cy="35" r="30"/><circle cx="660" cy="135" r="25"/><circle cx="340" cy="500" r="22"/><circle cx="435" cy="490" r="25"/></g>
+    <text x="105" y="300" transform="rotate(-82 105 300)" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="38" fill="#426f65">Lake Huron</text>
+    <text x="565" y="263" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#5c6454" transform="rotate(-2 565 263)">Example Street</text>
+    <text x="600" y="140" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#536449">Example Park</text>
+    <circle cx="450" cy="340" r="68" fill="#b65c3e" opacity=".13"/>
+    <path d="M450 355 C435 330 410 310 410 285 A40 40 0 1 1 490 285 C490 310 465 330 450 355Z" fill="#a94f35" stroke="#fff8e9" stroke-width="5"/>
+    <circle cx="450" cy="285" r="14" fill="#fff8e9"/>
+    <rect x="365" y="365" width="172" height="40" rx="20" fill="#234b40"/>
+    <text x="451" y="392" text-anchor="middle" fill="#fff8e9" font-family="sans-serif" font-size="19">Example Café</text>
+    </svg>

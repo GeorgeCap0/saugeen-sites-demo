@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<script src="brand.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>[[brand]] | Websites for Local Businesses</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="scroll-landing.css">
+  <script src="scroll-landing.js" defer></script>
+</head>
+<body>
+  <header class="site-nav" id="site-nav">
+    <a class="nav-brand" href="#top" data-jump="0">
+      <span class="nav-brand-mark">[[initial]]</span>
+      <span>[[upper]]<span class="nav-brand-dot">.</span></span>
+    </a>
+    <button class="nav-menu-btn" id="nav-menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="#build" data-jump="0.28">Build</a>
+      <a href="#local" data-jump="0.54">Local Impact</a>
+      <a href="#process" data-jump="0.77">How it works</a>
+      <a href="#pricing" data-jump="0.96">Pricing</a>
+      <a href="sample-client-site/index.html">Sample Site ↗</a>
+      <a class="nav-signin" href="dashboard/signin.html">Sign in</a>
+      <a class="nav-cta" href="dashboard/billing.html">Get started →</a>
+    </nav>
+  </header>
+
+  <div class="stage-pin" aria-hidden="true">
+    <canvas id="scene-canvas"></canvas>
+  </div>
+
+  <nav class="hud-rail" id="hud-rail" aria-label="Scene navigation">
+    <button class="hud-step active" data-jump="0.06"><span>01 Intro</span><i class="hud-step-bar"></i></button>
+    <button class="hud-step" data-jump="0.28"><span>02 Build</span><i class="hud-step-bar"></i></button>
+    <button class="hud-step" data-jump="0.54"><span>03 Local</span><i class="hud-step-bar"></i></button>
+    <button class="hud-step" data-jump="0.77"><span>04 Process</span><i class="hud-step-bar"></i></button>
+    <button class="hud-step" data-jump="0.96"><span>05 Pricing</span><i class="hud-step-bar"></i></button>
+  </nav>
+
+  <div class="hud-counter" id="hud-counter">
+    <span id="hud-frame">FRAME 000 / 240</span>
+    <span class="hud-progress-track"><span class="hud-progress-fill" id="hud-progress-fill"></span></span>
+  </div>
+
+  <div class="hud-hint" id="hud-hint">Scroll to play ↓</div>
+
+  <section class="pricing-overlay" id="pricing-overlay" aria-label="Pricing and get started">
+    <div class="pricing-inner">
+      <div class="landing-domain"><span>[[domain]]</span><span class="landing-domain-sep">/</span><span>Client portal: [[dashboard]]</span></div>
+      <div class="pricing-head">
+        <div>
+          <div class="pricing-eyebrow">
+            <span>05 / Simple Pricing</span>
+            <span class="example-pill">EXAMPLE PRICES · CAD</span>
+          </div>
+          <h2>Pay once. Own your site.</h2>
+        </div>
+        <p>All prices are placeholder examples in CAD before applicable taxes. You receive your HTML files with every tier.</p>
+      </div>
+
+      <div class="tier-grid">
+        <article class="tier-card">
+          <h3 class="tier-name">Starter One-Pager</h3>
+          <p class="tier-desc">A clean single page with all the essentials.</p>
+          <div class="tier-price">$299 <small>CAD</small></div>
+          <div class="tier-sub">One-time payment</div>
+          <ul class="tier-list">
+            <li>One-page custom mobile-ready website</li>
+            <li>About, services, hours, map &amp; contact</li>
+            <li>1 round of revisions + full HTML ZIP</li>
+          </ul>
+          <a class="tier-btn" href="dashboard/billing.html?build=starter">Choose Starter One-Pager</a>
+        </article>
+
+        <article class="tier-card featured">
+          <span class="tier-badge">Popular Example</span>
+          <h3 class="tier-name">Local Business</h3>
+          <p class="tier-desc">Room to showcase your menu, services &amp; photos.</p>
+          <div class="tier-price">$499 <small>CAD</small></div>
+          <div class="tier-sub">One-time payment</div>
+          <ul class="tier-list">
+            <li>Up to 4 custom pages + photo gallery</li>
+            <li>Contact form &amp; basic local SEO tags</li>
+            <li>2 rounds of revisions + full HTML ZIP</li>
+          </ul>
+          <a class="tier-btn" href="dashboard/billing.html?build=standard">Choose Local Business</a>
+        </article>
+
+        <article class="tier-card">
+          <h3 class="tier-name">Full Local Pro</h3>
+          <p class="tier-desc">For established businesses with a wider offering.</p>
+          <div class="tier-price">$699 <small>CAD</small></div>
+          <div class="tier-sub">One-time payment</div>
+          <ul class="tier-list">
+            <li>Up to 7 custom pages + custom photo layout</li>
+            <li>Google Business Profile link-up</li>
+            <li>3 rounds of revisions + full HTML ZIP</li>
+          </ul>
+          <a class="tier-btn" href="dashboard/billing.html?build=expanded">Choose Full Local Pro</a>
+        </article>
+      </div>
+
+      <div class="monthly-bar">
+        <div class="monthly-label">
+          <strong>Optional Monthly Care</strong>
+          <span>Cancel any time · Example prices</span>
+        </div>
+        <a class="monthly-item" href="dashboard/billing.html?plan=none#monthly-plan">
+          <div><strong>Self-Host</strong><small>Host your own HTML files</small></div>
+          <b>$0<span>/mo</span></b>
+        </a>
+        <a class="monthly-item hot" href="dashboard/billing.html?plan=care#monthly-plan">
+          <div><strong>Essential Care</strong><small>Hosting + SSL + 2 edits/mo</small></div>
+          <b>$20<span>/mo</span></b>
+        </a>
+        <a class="monthly-item" href="dashboard/billing.html?plan=priority#monthly-plan">
+          <div><strong>Active Growth</strong><small>Hosting + 6 edits/mo + priority</small></div>
+          <b>$45<span>/mo</span></b>
+        </a>
+      </div>
+
+      <div class="final-cta">
+        <div>
+          <h3>Ready to get your business online?</h3>
+          <p>Sign in or get started at <strong>[[dashboard]]</strong> · [[domain]]</p>
+        </div>
+        <div class="cta-actions">
+          <a class="cta-secondary" href="dashboard/signin.html">Sign in</a>
+          <a class="cta-primary" href="dashboard/billing.html">Get started →</a>
+          <a class="cta-secondary" href="sample-client-site/index.html">Sample Site ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="scroll-runway" id="top" aria-label="Scroll-driven presentation"></main>
+</body>
+</html>
