@@ -1,0 +1,42 @@
+# HTML, CSS, and JS revalidate on every load so a deploy is visible without a hard refresh.
+# Query strings (?v= from ASSET_VERSION) still bust any cache that ignores these headers.
+# Fonts and images keep Cloudflare Pages default caching.
+
+/
+  Cache-Control: no-cache
+
+/*.html
+  Cache-Control: no-cache
+
+/dashboard
+  Cache-Control: no-cache
+
+/dashboard/
+  Cache-Control: no-cache
+
+/dashboard/*.html
+  Cache-Control: no-cache
+
+/sample-client-site
+  Cache-Control: no-cache
+
+/sample-client-site/
+  Cache-Control: no-cache
+
+/sample-client-site/*.html
+  Cache-Control: no-cache
+
+/*.js
+  Cache-Control: no-cache
+
+/*.css
+  Cache-Control: no-cache
+
+/dashboard/*.js
+  Cache-Control: no-cache
+
+/sample-client-site/*.js
+  Cache-Control: no-cache
+
+/sample-client-site/*.css
+  Cache-Control: no-cache

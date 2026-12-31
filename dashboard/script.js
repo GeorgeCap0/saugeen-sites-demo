@@ -199,11 +199,15 @@ if (document.getElementById("save-draft")) {
 
   const dialog = document.getElementById("image-dialog");
   let activeSlot = "hero";
-  document.querySelectorAll("[data-choose]").forEach(btn => btn.addEventListener("click", () => {
-    activeSlot = btn.dataset.choose;
+  function openSwap(slot) {
+    activeSlot = slot;
     document.getElementById("upload-status").textContent = "PNG, JPEG or WebP, up to 5 MB. The image stays in your browser.";
     dialog.showModal();
-  }));
+  }
+  document.querySelectorAll("[data-choose]").forEach(btn => btn.addEventListener("click", () => openSwap(btn.dataset.choose)));
+  document.querySelectorAll("#preview-frame [data-preview-swap]").forEach(btn => {
+    btn.addEventListener("click", () => openSwap(btn.dataset.previewSwap));
+  });
   document.getElementById("close-dialog").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", e => {if(e.target === dialog) dialog.close();});
   function setImage(src) {
