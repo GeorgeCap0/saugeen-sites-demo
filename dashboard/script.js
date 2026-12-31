@@ -71,8 +71,10 @@ if (signin) {
   });
 }
 
+let activePreviewEdit = null;
 function renderPreview(data) {
   document.querySelectorAll("[data-preview]").forEach(el => {
+    if (el === activePreviewEdit) return;
     const key = el.dataset.preview;
     const value = data[key] || "";
     if (key === "headline") {
@@ -274,6 +276,120 @@ if (document.getElementById("save-draft")) {
   window.addEventListener("beforeunload", e => {
     if (dirty) {e.preventDefault(); e.returnValue = "";}
   });
+
+  const previewRoot = document.getElementById("preview-frame");
+  const multilineFields = new Set(["headline", "tagline", "about"]);
+  function editableValue(el) {
+    let out = "";
+    const walk = node => {
+      if (node.nodeType === Node.TEXT_NODE) out += node.nodeValue;
+      else if (node.nodeName === "BR") out += "\n";
+      else {
+        const block = node.nodeName === "DIV" || node.nodeName === "P";
+        if (block && out && !out.endsWith("\n")) out += "\n";
+        node.childNodes.forEach(walk);
+      }
+    };
+    el.childNodes.forEach(walk);
+    return out.replace(/\u00a0/g, " ");
+  }
+  function commitValue(value, multiline) {
+    if (!multiline) return value.replace(/\s+/g, " ").trim();
+    return value.replace(/[ \t]+\n/g, "\n").replace(/\n+$/g, "");
+  }
+  function insertPlainText(text, multiline) {
+    const clean = multiline ? text.replace(/\r\n/g, "\n") : text.replace(/\s+/g, " ");
+    const sel = window.getSelection();
+    if (!sel || !sel.rangeCount) return;
+    const range = sel.getRangeAt(0);
+    range.deleteContents();
+    const frag = document.createDocumentFragment();
+    let last = null;
+    clean.split("\n").forEach((line, i) => {
+      if (i) {
+        last = document.createElement("br");
+        frag.appendChild(last);
+      }
+      if (line) {
+        last = document.createTextNode(line);
+        frag.appendChild(last);
+      }
+    });
+    if (!last) return;
+    range.insertNode(frag);
+    range.setStartAfter(last);
+    range.collapse(true);
+    sel.removeAllRanges();
+    sel.addRange(range);
+  }
+  if (previewRoot) {
+    previewRoot.querySelectorAll("[data-preview]").forEach(el => {
+      const key = el.dataset.preview;
+      const field = fields.find(f => f.dataset.field === key);
+      const multiline = multilineFields.has(key);
+      el.setAttribute("contenteditable", "true");
+      el.setAttribute("role", "textbox");
+      el.setAttribute("aria-label", "Edit " + key);
+      el.setAttribute("spellcheck", "true");
+      if (multiline) el.setAttribute("aria-multiline", "true");
+      let snapshot = "";
+      let editing = false;
+      function beginEdit() {
+        if (editing) return;
+        editing = true;
+        activePreviewEdit = el;
+        snapshot = data[key] || (field ? field.value : "") || "";
+      }
+      el.addEventListener("pointerdown", beginEdit);
+      el.addEventListener("focus", beginEdit);
+      el.addEventListener("click", () => el.focus());
+      el.addEventListener("input", () => {
+        let value = editableValue(el);
+        if (!multiline) value = value.replace(/\n+/g, " ");
+        const max = field && field.maxLength > 0 ? field.maxLength : 0;
+        if (max && value.length > max) value = value.slice(0, max);
+        data[key] = value;
+        if (field) field.value = value;
+        dirty = true;
+        state.textContent = "Unsaved changes";
+      });
+      el.addEventListener("keydown", e => {
+        if (e.key === "Escape") {
+          e.preventDefault();
+          data[key] = snapshot;
+          if (field) field.value = snapshot;
+          editing = false;
+          activePreviewEdit = null;
+          renderPreview(data);
+          el.blur();
+          return;
+        }
+        if (e.key === "Enter") {
+          e.preventDefault();
+          if (!multiline) {
+            el.blur();
+            return;
+          }
+          if (!document.execCommand("insertLineBreak")) insertPlainText("\n", true);
+          el.dispatchEvent(new Event("input"));
+        }
+      });
+      el.addEventListener("paste", e => {
+        e.preventDefault();
+        const text = (e.clipboardData || window.clipboardData).getData("text/plain") || "";
+        insertPlainText(text, multiline);
+        el.dispatchEvent(new Event("input"));
+      });
+      el.addEventListener("blur", () => {
+        data[key] = commitValue(data[key] || "", multiline);
+        if (field) field.value = data[key];
+        editing = false;
+        if (activePreviewEdit === el) activePreviewEdit = null;
+        renderPreview(data);
+      });
+    });
+  }
+
   sync();
 }
 

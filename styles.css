@@ -125,6 +125,11 @@ dialog{border:0;border-radius:15px;padding:25px;width:min(680px,92vw);max-height
 .plan-note{margin:14px 0 0;font-size:12px;line-height:1.55;color:#627086}
 .plan-note strong{color:#172033}
 .plan-card .plan-note{margin:0 0 12px}
+.preview-edit-hint{margin:0;padding:8px 18px;background:#f7f9ff;border-bottom:1px solid #e6e9f0;color:#455578;font-size:12px}
+#preview-frame [data-preview]{cursor:text;border-radius:4px;outline:1px dashed transparent;outline-offset:2px;transition:outline-color .15s,background .15s}
+#preview-frame [data-preview]:hover,#preview-frame [data-preview]:focus{outline:2px solid #254bff;background:#254bff14}
+#preview-frame [data-preview]:focus{outline-style:solid}
+#preview-frame .mini-links,#preview-frame .mini-btn,#preview-frame img,#preview-frame h4,#preview-frame small{cursor:default}
 
 /* Branded not-found page */
 .not-found-page{min-height:100vh;background:#f7f8fc;color:#172033}
