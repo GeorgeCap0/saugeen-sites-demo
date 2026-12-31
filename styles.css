@@ -154,3 +154,19 @@ dialog{border:0;border-radius:15px;padding:25px;width:min(680px,92vw);max-height
 .not-found .btn.primary{background:var(--brand-accent,#254bff);box-shadow:0 1px 2px #10245e30}
 .not-found .btn.primary:hover{background:#1938d6}
 .not-found .btn.secondary:hover{border-color:var(--brand-accent,#254bff);color:var(--brand-accent,#254bff)}
+
+/* Dashboard onboarding tour */
+body.tour-open{overscroll-behavior:none}
+#tour-root[hidden]{display:none}
+.tour-blocker{position:fixed;inset:0;z-index:80;background:transparent}
+.tour-hole{position:fixed;z-index:81;border-radius:12px;box-shadow:0 0 0 9999px rgba(13,22,43,.62);outline:2px solid var(--brand-accent,#254bff);outline-offset:2px;pointer-events:none;transition:top .18s,left .18s,width .18s,height .18s}
+.tour-card{position:fixed;z-index:82;width:min(340px,calc(100vw - 24px));background:#fff;color:#172033;border:1px solid #e3e7ef;border-radius:14px;padding:18px 18px 16px;box-shadow:0 18px 50px #0d162b33}
+.tour-card h2{font-size:18px;margin:0 28px 8px 0;letter-spacing:-.02em}
+.tour-card p{margin:0;color:#455578;font-size:14px;line-height:1.5}
+.tour-count{margin:0 0 6px!important;color:var(--brand-accent,#254bff)!important;font-size:12px!important;font-weight:600}
+.tour-close{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:#f1f3f8;color:#172033;font-size:22px;line-height:1}
+.tour-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}
+.tour-actions .btn{min-height:44px;min-width:88px}
+.tour-card.tour-sheet{left:0!important;right:0;bottom:0;top:auto!important;width:100%;max-width:none;border-radius:16px 16px 0 0;padding:20px 18px calc(16px + env(safe-area-inset-bottom))}
+#help-dialog .stack{margin-top:14px}
+@media(prefers-reduced-motion:reduce){.tour-hole{transition:none}}

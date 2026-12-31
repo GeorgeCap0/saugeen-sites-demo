@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="en-CA">
 <head>
-<script src="../brand.js?v=6" defer></script>
+<script src="../brand.js?v=7" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Edit website | [[brand]]</title>
 <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css?v=6">
-<script src="script.js?v=6" defer></script>
+<link rel="stylesheet" href="../styles.css?v=7">
+<script src="script.js?v=7" defer></script>
+<script src="tour.js?v=7" defer></script>
 </head>
 <body class="app-body dashboard-host">
 <div class="mock-browser-chrome" aria-label="Mock browser address">
@@ -23,14 +24,16 @@
 <div class="workspace"><span class="avatar cafe">EC</span><div><strong>Example Café</strong><small>Client workspace</small></div></div>
 <p class="side-label">WORKSPACE</p>
 <nav aria-label="Client navigation">
-<a href="dashboard.html"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Overview</span></a>
-<a href="editor.html" class="active" aria-current="page"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1L20 7.5a2.1 2.1 0 0 0-3.5-3.5L5 15.5 4 20Z"/></svg><span>Edit website</span></a>
-<a href="billing.html"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></svg><span>Billing & plans</span></a>
+<a href="dashboard.html" data-tour="nav-overview"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Overview</span></a>
+<a href="editor.html" class="active" aria-current="page" data-tour="nav-editor"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5 4 4M4 20l4.5-1L20 7.5a2.1 2.1 0 0 0-3.5-3.5L5 15.5 4 20Z"/></svg><span>Edit website</span></a>
+<a href="billing.html" data-tour="nav-billing"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></svg><span>Billing & plans</span></a>
 </nav>
 <p class="side-label second">HELP &amp; LINKS</p>
 <nav aria-label="Other links">
 <a href="../sample-client-site/index.html"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span>View sample website</span></a>
-<a href="editor.html#request"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 1-1 1.7M12 17h.01"/></svg><span>Request a change</span></a>
+<a href="editor.html#request" data-tour="nav-request"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 1-1 1.7M12 17h.01"/></svg><span>Request a change</span></a>
+<a href="#need-help" data-tour="help" id="need-help"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 1-1 1.7M12 17h.01"/></svg><span>Need help?</span></a>
+<a href="#replay-tour" data-tour="replay" id="replay-tour"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><span>Replay tour</span></a>
 <a href="../index.html"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg><span>Back to [[domain]]</span></a>
 </nav>
 <div class="sidebar-bottom"><a href="signin.html"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4M14 8l4 4-4 4M18 12H9"/></svg><span>Sign out</span></a><div class="user"><span class="avatar">EO</span><div><strong>Example Owner</strong><small>owner@example.com</small></div></div></div>
@@ -38,11 +41,11 @@
 <div class="app-main">
 <header class="app-top"><span class="breadcrumb">Client workspace <span>/</span> <strong>Edit website</strong></span><div><span class="portal-domain">[[dashboard]]</span><span class="demo-pill">Demo account</span><a class="avatar small-avatar" href="dashboard.html" aria-label="Account overview">EO</a></div></header>
 <main class="app-content">
-<div class="page-head editor-head"><div><a class="back inline" href="dashboard.html">← Overview</a><h1>Edit your website</h1><p>Make a change and see it in the preview on this page.</p></div><div class="actions"><span class="save-state" id="save-state">All changes saved</span><button class="btn secondary" id="save-draft">Save draft</button><button class="btn primary" id="publish">Publish changes</button></div></div>
+<div class="page-head editor-head"><div><a class="back inline" href="dashboard.html">← Overview</a><h1>Edit your website</h1><p>Make a change and see it in the preview on this page.</p></div><div class="actions" data-tour="save-publish"><span class="save-state" id="save-state">All changes saved</span><button class="btn secondary" id="save-draft">Save draft</button><button class="btn primary" id="publish">Publish changes</button></div></div>
 
 <div class="editor-grid">
 <div class="editor-controls">
-<section class="card editor-section" id="text"><div class="card-head"><div><h2>Edit text</h2><p>Update the words on your website. Unlimited self-serve text edits, on every plan.</p></div><span class="step-chip">1</span></div>
+<section class="card editor-section" id="text" data-tour="form-fallback"><div class="card-head"><div><h2>Edit text</h2><p>Update the words on your website. Unlimited self-serve text edits, on every plan.</p></div><span class="step-chip">1</span></div>
 <div class="stack">
 <label>Business name<input data-field="name" maxlength="40"></label>
 <label>Main headline<textarea data-field="headline" rows="3" maxlength="100"></textarea><small class="hint">Press Enter to start a new line.</small></label>
@@ -53,7 +56,7 @@
 <section class="card editor-section" id="images"><div class="card-head"><div><h2>Images</h2><p>Swap a photo in an existing spot yourself. Unlimited on every plan. Adding a new image spot is a team change request.</p></div><span class="step-chip">2</span></div>
 <div class="stack"><div class="image-slot" data-slot="hero"><img src="../assets/hero-lake.svg" alt=""><div><strong>Main image</strong><small>Placeholder illustration</small></div><button type="button" class="btn secondary small choose-image" data-choose="hero">Swap image</button></div><div class="image-slot" data-slot="first"><img src="../assets/coffee.svg" alt=""><div><strong>Gallery image 1</strong><small>Placeholder illustration</small></div><button type="button" class="btn secondary small choose-image" data-choose="first">Swap image</button></div><div class="image-slot" data-slot="second"><img src="../assets/croissant.svg" alt=""><div><strong>Gallery image 2</strong><small>Placeholder illustration</small></div><button type="button" class="btn secondary small choose-image" data-choose="second">Swap image</button></div><div class="image-slot" data-slot="third"><img src="../assets/bread.svg" alt=""><div><strong>Gallery image 3</strong><small>Placeholder illustration</small></div><button type="button" class="btn secondary small choose-image" data-choose="third">Swap image</button></div></div>
 </section>
-<section class="card editor-section" id="request"><div class="card-head"><div><h2>Request a change</h2><p>We'll take care of updates you'd rather hand off. These count as the edits in your monthly plan, such as new sections or pages, layout or design changes, and adding new photos or a gallery.</p></div><span class="step-chip">3</span></div>
+<section class="card editor-section" id="request" data-tour="change-request"><div class="card-head"><div><h2>Request a change</h2><p>We'll take care of updates you'd rather hand off. These count as the edits in your monthly plan, such as new sections or pages, layout or design changes, and adding new photos or a gallery.</p></div><span class="step-chip">3</span></div>
 <form id="request-form" class="stack"><label>Type of change<select name="type"><option>Add new photos or a gallery</option><option>Layout or design change</option><option>Add a page or section</option><option>Something else</option></select></label>
 <label>Describe the change<textarea name="details" rows="3" placeholder="For example: Please add photos of our new seasonal menu." required maxlength="1000"></textarea></label>
 <button class="btn primary" type="submit">Send change request</button><p class="form-note">Demo only. Requests are saved in this browser and aren't sent to anyone.</p></form>
@@ -68,8 +71,8 @@
 <div class="mini">
 <div class="mini-nav"><strong data-preview="name">Example Café</strong><span class="mini-links"><span>About</span><span>Menu</span><span>Visit</span></span></div>
 <div class="mini-hero">
-<div class="mini-copy"><small>A LITTLE CAFÉ BY LAKE HURON</small><h3 data-preview="headline">Good coffee.<br>Slow mornings.<br><em>Stay awhile.</em></h3><p data-preview="tagline">Freshly brewed coffee, warm pastries and the slower side of lakeside life.</p><span class="mini-btn">Explore our menu</span></div>
-<button type="button" class="preview-swap" data-preview-swap="hero" aria-label="Swap photo: main image"><img data-preview-img="hero" src="../assets/hero-lake.svg" alt="Placeholder lake illustration"><span class="preview-swap-badge">Swap photo</span></button>
+<div class="mini-copy"><small>A LITTLE CAFÉ BY LAKE HURON</small><h3 data-preview="headline" data-tour="inline-text">Good coffee.<br>Slow mornings.<br><em>Stay awhile.</em></h3><p data-preview="tagline">Freshly brewed coffee, warm pastries and the slower side of lakeside life.</p><span class="mini-btn">Explore our menu</span></div>
+<button type="button" class="preview-swap" data-preview-swap="hero" data-tour="inline-photo" aria-label="Swap photo: main image"><img data-preview-img="hero" src="../assets/hero-lake.svg" alt="Placeholder lake illustration"><span class="preview-swap-badge">Swap photo</span></button>
 </div>
 <div class="mini-bottom"><div><button type="button" class="preview-swap" data-preview-swap="first" aria-label="Swap photo: gallery image 1"><img data-preview-img="first" src="../assets/coffee.svg" alt="Placeholder coffee illustration"><span class="preview-swap-badge">Swap photo</span></button><span>Example coffee</span></div><div><button type="button" class="preview-swap" data-preview-swap="second" aria-label="Swap photo: gallery image 2"><img data-preview-img="second" src="../assets/croissant.svg" alt="Placeholder pastry illustration"><span class="preview-swap-badge">Swap photo</span></button><span>Example pastries</span></div><div><button type="button" class="preview-swap" data-preview-swap="third" aria-label="Swap photo: gallery image 3"><img data-preview-img="third" src="../assets/bread.svg" alt="Placeholder bread illustration"><span class="preview-swap-badge">Swap photo</span></button><span>Example bakery</span></div></div>
 <div class="mini-extra"><div><h4>Our story</h4><p data-preview="about">Example Café is a welcoming neighbourhood coffee shop by Lake Huron.</p></div><div><h4>Opening hours</h4><p data-preview="hours">Monday–Friday, 7 am–4 pm</p></div></div>
