@@ -1352,13 +1352,32 @@
     render(getProgress());
   };
 
+  // Direct loads such as /#build have no matching in-page target, so map
+  // section hashes to the same progress values used by the nav jump buttons.
+  const HASH_PROGRESS = {
+    '#top': 0,
+    '#build': 0.28,
+    '#local': 0.54,
+    '#process': 0.77,
+    '#pricing': 0.96
+  };
+
+  function scrollToHash() {
+    const hash = location.hash;
+    if (!Object.prototype.hasOwnProperty.call(HASH_PROGRESS, hash)) return false;
+    window.__setScrollProgress(HASH_PROGRESS[hash]);
+    return true;
+  }
+
+  window.addEventListener('hashchange', scrollToHash);
+
   // Initial render once fonts are ready
   resize();
   const initialProgress = new URLSearchParams(location.search).get('p');
   if (initialProgress !== null && Number.isFinite(Number(initialProgress))) {
     window.__setScrollProgress(Number(initialProgress));
-  } else if (location.hash === '#pricing') {
-    window.__setScrollProgress(0.96);
+  } else {
+    scrollToHash();
   }
   if (document.fonts && document.fonts.ready) {
     document.fonts.ready.then(() => render(getProgress()));

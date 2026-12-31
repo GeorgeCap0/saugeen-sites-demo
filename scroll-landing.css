@@ -1,21 +1,21 @@
 /* Bundled local fonts so the page renders identically offline */
 @font-face {
   font-family: 'Inter';
-  src: url('assets/fonts/inter.ttf') format('truetype');
+  src: url('assets/fonts/inter.woff2') format('woff2');
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
 }
 @font-face {
   font-family: 'DM Serif Display';
-  src: url('assets/fonts/dm-serif-regular.ttf') format('truetype');
+  src: url('assets/fonts/dm-serif-regular.woff2') format('woff2');
   font-style: normal;
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: 'DM Serif Display';
-  src: url('assets/fonts/dm-serif-italic.ttf') format('truetype');
+  src: url('assets/fonts/dm-serif-italic.woff2') format('woff2');
   font-style: italic;
   font-weight: 400;
   font-display: swap;
