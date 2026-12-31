@@ -1,5 +1,5 @@
 {
   "version": 1,
-  "include": ["/README.md"],
+  "include": ["/README.md", "/ASSET_VERSION"],
   "exclude": []
 }
